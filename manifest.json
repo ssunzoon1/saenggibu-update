@@ -11,7 +11,7 @@
    "minExe": "2.8.0"
   },
   "app.html": {
-   "version": "2.12.14",
+   "version": "2.12.15",
    "minExe": "2.12.0"
   },
   "models.json": {
@@ -21,9 +21,9 @@
  },
  "notice": "",
  "exe": {
-  "version": "2.12.14",
+  "version": "2.12.15",
   "file": "SaenggibuHelper.exe",
-  "sha256": "da6ea691aeee14d2d59e409effe485f226bb2df654ae1c94b7effc9a529ad633",
-  "notes": "평가계획으로 관찰기록 만들기(성취기준 전체 표시·PDF 받는 방법 안내)·새 AI 모델(v4)·생기부 점검(PDF)"
+  "sha256": "0d2cce0da670a7e5a3390482c2b59d3b33918c8c0e5f490857bd13a6a27788f0",
+  "notes": "학생상담 제목 정리(날짜 괄호·분류명 꼬리 없앰)·주말·공휴일·방학 상담은 전화상담으로·방학 기간 입력·업데이트 오류(프로그램 꺼짐) 안내 개선"
  }
 }
