@@ -11,7 +11,7 @@
    "minExe": "2.8.0"
   },
   "app.html": {
-   "version": "2.12.29",
+   "version": "2.12.30",
    "minExe": "2.12.0"
   },
   "models.json": {
@@ -21,9 +21,9 @@
  },
  "notice": "",
  "exe": {
-  "version": "2.12.29",
+  "version": "2.12.30",
   "file": "SaenggibuHelper.exe",
-  "sha256": "55c01b21d7722baa4ae66d4fd3dd5df1ef7314bf2a43f665e6c7595baaea2e9e",
-  "notes": "봉사활동 탭 일정 칸 안내 문구를 봉사 예시로 바꿈"
+  "sha256": "b24f1e12da07b3b25553cef620098b7e0bf9172597f90a92393ac56b9c0b1fe3",
+  "notes": "③ 교과 관찰: 왼쪽 메뉴의 단원으로·평가계획으로를 합치고, 과목을 고른 뒤 화면 위에서 고르게 함(입력한 쪽이 먼저 나오고, 둘 중 하나라도 입력하면 과목에 ✔)"
  }
 }
