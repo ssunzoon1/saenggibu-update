@@ -11,7 +11,7 @@
    "minExe": "2.8.0"
   },
   "app.html": {
-   "version": "2.12.21",
+   "version": "2.12.22",
    "minExe": "2.12.0"
   },
   "models.json": {
@@ -21,9 +21,9 @@
  },
  "notice": "",
  "exe": {
-  "version": "2.12.21",
+  "version": "2.12.22",
   "file": "SaenggibuHelper.exe",
-  "sha256": "fb0a2007d46b9d28cf4b0921d00b68f6c6f3e9e46b55329599a6db0de6d7ebe0",
-  "notes": "창체 날짜별 누가기록 자동 입력: Tab 3번이 기본, 출석인정결석 등 칸이 막힌 학생은 건너뛰고 Tab 1번 더"
+  "sha256": "f980e32a39c39ecb4b979b42c3814012ea11666fb2f7095571430cd64a94cc2d",
+  "notes": "창체 날짜별 누가기록 자동 입력: 예전 설정의 Tab 1이 남아 있던 것을 3으로 바로잡음, 3이 아니면 빨간 표시"
  }
 }
