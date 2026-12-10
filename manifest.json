@@ -11,7 +11,7 @@
    "minExe": "2.8.0"
   },
   "app.html": {
-   "version": "2.12.17",
+   "version": "2.12.18",
    "minExe": "2.12.0"
   },
   "models.json": {
@@ -21,9 +21,9 @@
  },
  "notice": "",
  "exe": {
-  "version": "2.12.17",
+  "version": "2.12.18",
   "file": "SaenggibuHelper.exe",
-  "sha256": "a6f9062d3058f981f629d2939ef248ae1c4483be1da726b0728b8cdbb22e2348",
-  "notes": "평가계획 PDF: 성취기준 번호가 없는 PDF와 단계 이름(매우 잘함~노력 요함)이 있는 PDF도 읽음"
+  "sha256": "ace7642f76aae69c048986857da2a85c6deab1a33eb431dde4b685dffd505cf8",
+  "notes": "나이스 엑셀 일괄업로드 양식 채우기(행발·자율자치·동아리·진로 특기사항), 자동 입력에 교과평가 단계·창체 날짜별 누가기록·한 학생 누가기록 추가, 학생마다 동아리 여러 개, ❓ 나이스 올리는 방법 안내"
  }
 }
