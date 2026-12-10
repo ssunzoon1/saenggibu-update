@@ -11,7 +11,7 @@
    "minExe": "2.8.0"
   },
   "app.html": {
-   "version": "2.12.26",
+   "version": "2.12.27",
    "minExe": "2.12.0"
   },
   "models.json": {
@@ -21,9 +21,9 @@
  },
  "notice": "",
  "exe": {
-  "version": "2.12.26",
+  "version": "2.12.27",
   "file": "SaenggibuHelper.exe",
-  "sha256": "2dfbe0c1a28e69082ffb3987adb9159c45e0350529a65c526225ee1a748d98d7",
-  "notes": "③ 단원으로에도 단원 목록·관찰기록을 다른 학기로 옮기는 버튼"
+  "sha256": "59e34638492338f8d6b1d3ec5591918b00d22832f108bb4fdc4ae176d04766da",
+  "notes": "창체 자율·자치·진로 예시 일정을 1학기·2학기로 나누고 새로 바꿈(예시 넣으면 누가기록 수도 맞춤)"
  }
 }
