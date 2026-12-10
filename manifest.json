@@ -11,7 +11,7 @@
    "minExe": "2.8.0"
   },
   "app.html": {
-   "version": "2.12.28",
+   "version": "2.12.29",
    "minExe": "2.12.0"
   },
   "models.json": {
@@ -21,9 +21,9 @@
  },
  "notice": "",
  "exe": {
-  "version": "2.12.28",
+  "version": "2.12.29",
   "file": "SaenggibuHelper.exe",
-  "sha256": "c70aa1a5bca398ad1285400ea908a2c08d61e8c6132f08ded399d2b85f5a53b1",
-  "notes": "⑤ 창체에 봉사활동 탭 추가(학생 메모 반영, 일정을 비우면 예시에서 원하는 개수만큼 골라 만듦)"
+  "sha256": "55c01b21d7722baa4ae66d4fd3dd5df1ef7314bf2a43f665e6c7595baaea2e9e",
+  "notes": "봉사활동 탭 일정 칸 안내 문구를 봉사 예시로 바꿈"
  }
 }
