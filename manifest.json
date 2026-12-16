@@ -11,7 +11,7 @@
    "minExe": "2.8.0"
   },
   "app.html": {
-   "version": "2.12.35",
+   "version": "2.12.36",
    "minExe": "2.12.0"
   },
   "models.json": {
@@ -21,9 +21,9 @@
  },
  "notice": "",
  "exe": {
-  "version": "2.12.35",
+  "version": "2.12.36",
   "file": "SaenggibuHelper.exe",
-  "sha256": "689f139de5b919856d10f437dd5982d019d0ddd10236731887d46db8994bc075",
-  "notes": "나이스 업로드용 엑셀(창체 특기사항)에 날짜·활동명 없이 문장만 들어가게 고침"
+  "sha256": "aaf1e81097cb11d0514e34e4512b024da4574a255581b4bda5de49d45d89a179",
+  "notes": "NEIS 자동 입력(창체)에도 활동명·날짜 없이 문장만 들어가게 고침"
  }
 }
