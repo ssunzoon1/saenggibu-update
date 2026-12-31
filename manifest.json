@@ -1,7 +1,7 @@
 {
  "files": {
   "rules.json": {
-   "version": "2026.12.25"
+   "version": "2026.12.31"
   },
   "standards.json": {
    "version": "2026.11.1"
@@ -11,19 +11,19 @@
    "minExe": "2.8.0"
   },
   "app.html": {
-   "version": "2.12.37",
+   "version": "2.12.38",
    "minExe": "2.12.0"
   },
   "models.json": {
-   "version": "2026.11.20",
-   "minExe": "2.10.0"
+   "version": "2026.12.31",
+   "minExe": "2.12.38"
   }
  },
  "notice": "",
  "exe": {
-  "version": "2.12.37",
+  "version": "2.12.38",
   "file": "SaenggibuHelper.exe",
-  "sha256": "898088a6d3307f8ad250ffd40e8aea1f5ebec1622023cb1e09cee2a2eedea749",
-  "notes": "기재할 수 없는 내용은 빼고 만들고, 활동과 안 어울리는 특성·비슷한 문장을 줄임"
+  "sha256": "5f186a9eae78ae7ebcec721169cdc1e6b2a53347876a151d2b29f746a3b2b886",
+  "notes": "새로 학습한 AI 모델(3.4GB를 한 번 새로 받아요). AI가 덧붙인 말을 색으로 표시하고, 임원 선거·띠·단증은 쓰지 않음. 단원과 안 맞는 성취기준을 줄임"
  }
 }

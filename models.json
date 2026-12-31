@@ -1,14 +1,14 @@
 {
- "version": "2026.11.20",
+ "version": "2026.12.31",
  "note": "프로그램이 받을 AI 모델. 모델 파일은 Cloudflare R2(dl.oiout.com/models/)에 올려 두고 url로 받음(토큰 없음). 다시 학습한 모델은 새 파일 이름으로 R2에 올린 뒤 tag·file·url·sha256을 바꾸고 version을 올리면, exe를 바꾸지 않아도 다음 실행 때 새 모델을 받고 예전 모델은 지움. tag는 Ollama 안에서 쓰는 이름(hf.co/ssunzoon/ 으로 시작해야 함), url은 https://dl.oiout.com/models/ 로 시작해야 함. sha256은 비워 두면 확인을 건너뜀(채워 두는 걸 권장).",
  "models": {
   "e2b": {
-   "tag": "hf.co/ssunzoon/sgb-e2b-v4-GGUF:Q4_K_M",
+   "tag": "hf.co/ssunzoon/sgb-e2b-v5-GGUF:Q4_K_M",
    "label": "Gemma 4 E2B 생기부 학습 · 표준",
    "gb": 3.4,
-   "file": "sgb-e2b-v4-Q4_K_M.gguf",
-   "url": "https://dl.oiout.com/models/sgb-e2b-v4-Q4_K_M.gguf",
-   "sha256": "5f58dd3d79701ebab2e75d3520de8baa2840760cdd7e447be641282f5387259c"
+   "file": "sgb-e2b-v5-Q4_K_M.gguf",
+   "url": "https://dl.oiout.com/models/sgb-e2b-v5-Q4_K_M.gguf",
+   "sha256": "c6ae13874470097ff456776fd84e6cac7309c6941e385d0c2c94e1118c09a463"
   },
   "g3": {
    "tag": "hf.co/ssunzoon/sgb-1b-v4-GGUF:Q4_K_M",
